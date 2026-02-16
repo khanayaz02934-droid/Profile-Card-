@@ -1,0 +1,54 @@
+*{
+
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+.contaner{
+border: 2px solid red;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);;
+}
+
+
+.card{
+height: 450px;
+width: 350px;
+border: 2px solid blue;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+padding-top: 30px;
+border-radius: 10px;
+/* background-color: aqua; */
+background: linear-gradient(135deg, #2c3e50, #00bcd4);
+
+}
+.img{
+background-image: url(./assets/ayaz.jpg);
+background-size: cover;
+height:100px;
+width: 100px;
+/* border: 2px solid red; */
+border-radius: 50%;
+margin-bottom: 20px
+}
+.icon{
+ font-size: 30px;
+ display: flex;
+ align-items: center;
+justify-content: space-evenly;
+margin-top: 10PX;
+color:red;
+
+}   
+.detales{
+    color: aliceblue;
+}
+
+
+    
